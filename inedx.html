@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bar Restorant Eri</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200') center/cover;
+height:250px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+header h1{
+background:rgba(0,0,0,.7);
+padding:15px 25px;
+border-radius:10px;
+font-size:32px;
+color:#ff4444;
+}
+
+nav{
+display:flex;
+overflow:auto;
+gap:10px;
+padding:15px;
+background:#1a1a1a;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+background:#ff4444;
+padding:10px 15px;
+border-radius:20px;
+white-space:nowrap;
+}
+
+section{
+padding:20px;
+}
+
+h2{
+text-align:center;
+color:#ff4444;
+margin-bottom:15px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px;
+border-bottom:1px solid #333;
+}
+
+.price{
+color:#ffd700;
+font-weight:bold;
+}
+
+footer{
+background:#1a1a1a;
+padding:20px;
+text-align:center;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🍽️ Bar Restorant Eri</h1>
+</header>
+
+<nav>
+<a href="#pije">Pije</a>
+<a href="#birra">Birra</a>
+<a href="#sallata">Sallata</a>
+<a href="#pasta">Pasta</a>
+<a href="#peshk">Peshk</a>
+</nav>
+
+<section id="pije">
+<h2>☕ Pije</h2>
+
+<div class="menu-item"><span>Kafe</span><span class="price">100L</span></div>
+<div class="menu-item"><span>Makiato</span><span class="price">100L</span></div>
+<div class="menu-item"><span>Kapuçino</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Fredo Kafe</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Frape</span><span class="price">250L</span></div>
+<div class="menu-item"><span>Neskafe</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Fanta</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Coca Cola</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Ujë</span><span class="price">100L</span></div>
+
+</section>
+
+<section id="birra">
+<h2>🍺 Birra & Verë</h2>
+
+<div class="menu-item"><span>Peroni</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Peja</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Heineken</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Corona</span><span class="price">400L</span></div>
+<div class="menu-item"><span>Paulaner</span><span class="price">400L</span></div>
+<div class="menu-item"><span>Kriko e vogel</span><span class="price">200L</span></div>
+<div class="menu-item"><span>Kriko e madhe</span><span class="price">400L</span></div>
+<div class="menu-item"><span>Raki Rushi</span><span class="price">100L</span></div>
+<div class="menu-item"><span>Vere e hapur</span><span class="price">0.5L   500L</span></div>
+<div class="menu-item"><span>Vere e hapur</span><span class="price">1L   1000L</span></div>
+</section>
+
+<section id="sallata">
+<h2>🥗 Sallata</h2>
+
+<div class="menu-item"><span>Sallatë Jeshile</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Sallatë Greke</span><span class="price">350L</span></div>
+<div class="menu-item"><span>Sallatë Fshati</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Perime Zgare</span><span class="price">400L</span></div>
+
+</section>
+
+<section id="Snacks">
+<h2>Snacks</h2>
+<div class="menu-item"><span>Patate</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Djath i bardh</span><span class="price">250L</span></div>
+<div class="menu-item"><span>Djath kackavall</span><span class="price">250L</span></div>
+<div class="menu-item"><span>Salc Kosi</span><span class="price"250L"></span></div>
+
+
+<section id="pasta">
+<h2>🍝 Pasta</h2>
+
+<div class="menu-item"><span>Linguini Fruta Deti</span><span class="price">800L</span></div>
+<div class="menu-item"><span>Linguini Karkalec</span><span class="price">900L</span></div>
+<div class="menu-item"><span>Rizoto Fruta Deti</span><span class="price">800L</span></div>
+<div class="menu-item"><span>Rizoto Karkalec</span><span class="price">900L</span></div>
+<div class="menu-item"><span> Makarona me salc</span><span class="price">350L</span></div>
+<div class="menu-item"><span> Makarona me gjalp</span><span class="price">350L</span></div>
+<div class="menu-item"><span> Midhje sote</span><span class="price">500L</span></div>
+
+</section>
+
+<section id="peshk">
+<h2>🐟 Peshk & Fruta Deti</h2>
+
+<div class="menu-item"><span>Karkalec Zgare</span><span class="price">1200L</span></div>
+<div class="menu-item"><span>Koce Zgare</span><span class="price">1000L</span></div>
+<div class="menu-item"><span>Levrek Zgare</span><span class="price">1000L</span></div>
+<div class="menu-item"><span>Oktapod Zgare</span><span class="price">1500L</span></div>
+<div class="menu-item"><span>kallamar Fritur/Zgare</span><span class="price">1000L</span></div>
+<div class="menu-item"><span>sepje Fritur/Zgare</span><span class="price">1000L</span></div>
+<div class="menu-item"><span>sepje dhe kallamar Fritur/Zgare</span><span class="price">1000L</span></div>
+
+</section>
+
+<section id="peshk i eger">
+<h2>🐟 Peshk i eger</h2>
+
+<div class="menu-item"><span>Koce I</span><span class="price">3000L</span></div>
+<div class="menu-item"><span>Koce II</span><span class="price">2000L</span></div>
+<div class="menu-item"><span>Levrek I</span><span class="price">2500L</span></div>
+<div class="menu-item"><span>Levrek II</span><span class="price">1700L</span></div>
+<div class="menu-item"><span>Merluc</span><span class="price">1600L</span></div>
+<div class="menu-item"><span>Barbun</span><span class="price">1600L</span></div>
+<div class="menu-item"><span>Peshk mix</span><span class="price">700L</span></div>
+
+</section>
+<section id="Supa">
+<h2>Supa</h2>
+<div class="menu-item"><span>Sup me perime</span><span class="price">300L</span></div>
+<div class="menu-item"><span>Sup peshku I</span><span class="price">400L</span></div>
+<div class="menu-item"><span>Tave dheu me karkalec dhe pana I</span><span class="price">800L</span></div>
+</section>
+
+<footer>
+<h3>📍 Bar Restorant Eri</h3>
+<p>Mirë se vini!</p>
+</footer>
+
+</body>
+</html>
